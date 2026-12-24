@@ -1,1 +1,1 @@
-This is an Amazon clone
+This is an Amazon clone project.
