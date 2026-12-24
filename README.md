@@ -1,1 +1,1 @@
-This is an Amazon clone project.
+This is an Amazon clone project in Html and Css.
